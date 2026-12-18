@@ -158,3 +158,10 @@ body.site .project .arrow {
     color: var(--accent);
 }
 .about-text p { margin: 0 0 8px; }
+body.site .project p { line-height: 1.6; }
+body.site .project .stack {
+    display: block;
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--accent);
+}
