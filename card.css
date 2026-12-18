@@ -180,3 +180,10 @@ body {
 }
 .project-link:hover { text-decoration: underline; }
 .project-link.muted { color: rgba(255, 255, 255, 0.4); }
+
+.btn.contact small {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    opacity: 0.6;
+}
