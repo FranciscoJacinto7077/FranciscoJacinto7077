@@ -1,3 +1,12 @@
+```console
+$ ./francisco_jacinto --greet
+   __ __    ____         _      __         __   ____
+  / // /__ / / /__      | | /| / /__  ____/ /__/ / /
+ / _  / -_) / / _ \_    | |/ |/ / _ \/ __/ / _  /_/
+/_//_/\__/_/_/\___( )   |__/|__/\___/_/ /_/\_,_(_)
+                  |/
+```
+
 <h1 align="center">Francisco Jacinto</h1>
 <p align="center">Computer Engineering Student · Porto, Portugal</p>
 
