@@ -139,3 +139,22 @@ body.site .project .project-link { margin-top: auto; }
 /* Texto do topo legível por cima do ASCII */
 .hero h1, .hero p { text-shadow: 0 0 6px #0b0d0a, 0 0 14px #0b0d0a, 0 0 24px #0b0d0a; }
 .hero p { color: rgba(255, 255, 255, 0.85); }
+
+/* Versão simples */
+.hero h1 { margin-bottom: 32px; }
+.grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+body.site .project {
+    position: relative;
+    padding: 22px 24px;
+    color: #fff;
+    text-decoration: none;
+}
+body.site .project h3 { margin: 0 0 6px; font-size: 18px; }
+body.site .project p { margin: 0; }
+body.site .project .arrow {
+    position: absolute;
+    top: 22px;
+    right: 24px;
+    color: var(--accent);
+}
+.about-text p { margin: 0 0 8px; }
