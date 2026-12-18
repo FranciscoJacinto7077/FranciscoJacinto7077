@@ -2,11 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact - Francisco Jacinto</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="card.css">
     <link rel="stylesheet" href="site.css">
 </head>
@@ -31,31 +30,12 @@
             <span class="email" id="email">franciscojacinto.labs@gmail.com</span>
             <div class="contact-actions">
                 <button class="pill primary" id="copy" type="button">Copy email</button>
-                <a class="pill" href="mailto:franciscojacinto.labs@gmail.com">Open mail app</a>
                 <a class="pill" href="https://www.linkedin.com/in/francisco-mf-jacinto/" target="_blank" rel="noopener">LinkedIn</a>
                 <a class="pill" href="https://github.com/FranciscoJacinto7077" target="_blank" rel="noopener">GitHub</a>
             </div>
         </section>
     </main>
-
-    <script>
-    {
-        const btn = document.getElementById('copy');
-        btn.addEventListener('click', async () => {
-            const email = document.getElementById('email').textContent;
-            try {
-                await navigator.clipboard.writeText(email);
-                btn.textContent = 'Copied!';
-            } catch {
-                const r = document.createRange();
-                r.selectNodeContents(document.getElementById('email'));
-                getSelection().removeAllRanges(); getSelection().addRange(r);
-                btn.textContent = 'Selected — press Ctrl+C';
-            }
-            setTimeout(() => btn.textContent = 'Copy email', 2000);
-        });
-    }
-    </script>
+    <script src="contact.js"></script>
     <script src="ascii.js"></script>
 </body>
 </html>
