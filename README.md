@@ -17,11 +17,13 @@ I like taking ideas from zero to deployed — full-stack web, mobile apps and th
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0d0a?style=for-the-badge&logo=typescript&logoColor=7d9458)
 ![Python](https://img.shields.io/badge/Python-0b0d0a?style=for-the-badge&logo=python&logoColor=7d9458)
 ![PHP](https://img.shields.io/badge/PHP-0b0d0a?style=for-the-badge&logo=php&logoColor=7d9458)
+![Java](https://img.shields.io/badge/Java-0b0d0a?style=for-the-badge&logo=openjdk&logoColor=7d9458)
 ![C#](https://img.shields.io/badge/C%23-0b0d0a?style=for-the-badge&logo=dotnet&logoColor=7d9458)
 <br>
 ![React](https://img.shields.io/badge/React-0b0d0a?style=for-the-badge&logo=react&logoColor=7d9458)
 ![Next.js](https://img.shields.io/badge/Next.js-0b0d0a?style=for-the-badge&logo=nextdotjs&logoColor=7d9458)
 ![React Native](https://img.shields.io/badge/React_Native-0b0d0a?style=for-the-badge&logo=expo&logoColor=7d9458)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0b0d0a?style=for-the-badge&logo=springboot&logoColor=7d9458)
 ![Node.js](https://img.shields.io/badge/Node.js-0b0d0a?style=for-the-badge&logo=nodedotjs&logoColor=7d9458)
 ![Tailwind](https://img.shields.io/badge/Tailwind-0b0d0a?style=for-the-badge&logo=tailwindcss&logoColor=7d9458)
 <br>
@@ -40,6 +42,7 @@ I like taking ideas from zero to deployed — full-stack web, mobile apps and th
 | **Foundline** | Platform that matches startup founders with developers and builders | Web app |
 | **RentScraper** | Aggregates rental listings from Portuguese real estate sites into one search | Python · Playwright · Node/Express · PostgreSQL · React |
 | **PCU + LSS** | Smart campus management platform with a custom domain-specific language and interpreter | PHP · MySQL · Python · PLY |
+| [**StudyMatch**](https://github.com/ELZY01/Grupo2_QS_Project) | Software Quality group project: web app that forms balanced student work groups from each student's grades and skills | React · Java · Spring Boot · PostgreSQL · JUnit |
 
 ---
 
