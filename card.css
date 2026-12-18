@@ -120,3 +120,34 @@ body {
     color: black;
     outline: none;
 }
+
+/* Página About me */
+.cardShape.about {
+    width: 560px;
+    padding-top: 0;
+    border-radius: 32px;
+    text-align: left;
+}
+
+.about-body { padding: 32px 32px 24px; }
+.about-body h2 { margin: 0 0 8px; }
+.about-body h3 {
+    margin: 24px 0 8px;
+    font-size: 14px;
+    color: var(--accent);
+}
+.cardShape.about p { margin: 0 0 12px; color: rgba(255, 255, 255, 0.8); line-height: 1.6; font-size: 14px; }
+.cardShape.about p.lead { color: #fff; font-size: 15px; }
+.about-body ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; color: rgba(255, 255, 255, 0.8); }
+.about-body b { color: #fff; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips span {
+    padding: 4px 10px;
+    font-size: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.cardShape.about .btn { text-align: center; }
