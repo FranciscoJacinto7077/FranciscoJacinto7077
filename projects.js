@@ -2,28 +2,12 @@
 // link: URL público (repo ou demo). Deixa vazio "" se o repo for privado.
 const PROJECTS = [
   {
-    name: "RentScraper",
-    year: "2026",
-    status: "In progress",
-    description: "Aggregates rental listings from Portuguese real estate sites (Imovirtual, Casa Sapo, Supercasa) into a single search.",
-    stack: ["Python", "Playwright", "Node.js", "Express", "PostgreSQL", "React", "Tailwind"],
-    link: ""
-  },
-  {
     name: "StudyMatch",
     year: "2026",
     status: "Group project",
     description: "Software Quality project at UPT: a web app that builds balanced student work groups from each student's grades and skills.",
     stack: ["React", "Java", "Spring Boot", "PostgreSQL", "JUnit"],
     link: "https://github.com/ELZY01/Grupo2_QS_Project"
-  },
-  {
-    name: "PCU + LSS",
-    year: "2026",
-    status: "Group project",
-    description: "Smart campus management platform, plus LSS: a custom domain-specific language with its own interpreter.",
-    stack: ["PHP", "MySQL", "Python", "PLY"],
-    link: ""
   },
   {
     name: "Foundline",
