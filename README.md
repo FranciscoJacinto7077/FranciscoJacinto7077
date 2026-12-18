@@ -40,8 +40,6 @@ I like taking ideas from zero to deployed — full-stack web, mobile apps and th
 | **Foundline** | Platform that matches startup founders with developers and builders | Web app |
 | **RentScraper** | Aggregates rental listings from Portuguese real estate sites into one search | Python · Playwright · Node/Express · PostgreSQL · React |
 | **PCU + LSS** | Smart campus management platform with a custom domain-specific language and interpreter | PHP · MySQL · Python · PLY |
-| **LifeOS** | Gamified life-organization app with Apple Health integration | React Native · Expo |
-| **Couples app** | Shared space with a Tamagotchi-style pet, wishlist, coupons and real-time chat | Next.js · Supabase |
 
 ---
 
