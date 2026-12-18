@@ -8,19 +8,37 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="background1">
+<body class="site">
     <canvas id="ascii" aria-hidden="true"></canvas>
-    <main class="cardShape about projects">
-        <div class="about-body">
-            <h2>Projects</h2>
-            <p class="lead">Things I've built and am building.</p>
-            <div id="project-list"></div>
-        </div>
-        <nav class="links">
-            <a class="btn" href="index.html">← Back</a>
+
+    <header class="topbar">
+        <a class="brand" href="index.html">Francisco Jacinto</a>
+        <nav>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="about.html">About</a>
+            <a href="mailto:franciscojacinto.labs@gmail.com">Contact</a>
         </nav>
+    </header>
+
+    <main class="page">
+        <section class="hero">
+            <h1>Projects</h1>
+            <p>Things I've built and am building.</p>
+        </section>
+
+        <section id="project-list" class="grid"></section>
     </main>
+
+    <footer class="footer">
+        <span>franciscojacinto.labs@gmail.com</span>
+        <span>
+            <a href="https://github.com/FranciscoJacinto7077" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="https://www.linkedin.com/in/francisco-mf-jacinto/" target="_blank" rel="noopener">LinkedIn</a>
+        </span>
+    </footer>
+
     <script src="projects.js"></script>
     <script src="ascii.js"></script>
 </body>

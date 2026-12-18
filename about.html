@@ -8,12 +8,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="site.css">
 </head>
-<body class="background1">
+<body class="site">
     <canvas id="ascii" aria-hidden="true"></canvas>
-    <main class="cardShape about">
-        <div class="about-body">
-            <h2>About me</h2>
+
+    <header class="topbar">
+        <a class="brand" href="index.html">Francisco Jacinto</a>
+        <nav>
+            <a href="projects.html">Projects</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="mailto:franciscojacinto.labs@gmail.com">Contact</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="hero">
+            <h1>About me</h1>
+        </section>
+        <section class="about-text">
             <p class="lead">Computer Engineering student at Universidade Portucalense, in Porto.</p>
 
             <p>I like taking ideas from zero to something people can actually use: full-stack web apps, mobile apps and, once, my own programming language with an interpreter.</p>
@@ -26,12 +39,17 @@
 
             <h3>Next</h3>
             <p>Looking for internships and part-time developer roles. Heading into AI with a master's down the line.</p>
-        </div>
-
-        <nav class="links">
-            <a class="btn" href="index.html">← Back</a>
-        </nav>
+        </section>
     </main>
+
+    <footer class="footer">
+        <span>franciscojacinto.labs@gmail.com</span>
+        <span>
+            <a href="https://github.com/FranciscoJacinto7077" target="_blank" rel="noopener">GitHub</a> ·
+            <a href="https://www.linkedin.com/in/francisco-mf-jacinto/" target="_blank" rel="noopener">LinkedIn</a>
+        </span>
+    </footer>
+
     <script src="ascii.js"></script>
 </body>
 </html>
