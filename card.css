@@ -1,0 +1,122 @@
+:root {
+    --accent: rgb(125, 148, 88);
+    --accent-dark: rgba(87, 104, 61, 0.95);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.background1 {
+    position: relative;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background: #0b0d0a;
+}
+
+#ascii {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+}
+
+.background1::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    transition: background 0.35s ease;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.background1:has(.cardShape:hover)::before {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* Card */
+.cardShape {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    position: relative;
+    z-index: 2;
+    width: 300px;
+    max-width: 100%;
+    padding-top: 24px;
+    overflow: hidden;
+    text-align: center;
+    transition: box-shadow 0.3s ease;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    backdrop-filter: blur(26px) saturate(153%);
+    -webkit-backdrop-filter: blur(26px) saturate(153%);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 60px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.cardShape:hover {
+    box-shadow:
+        0 0 20px 4px var(--accent),
+        0 0 60px 15px var(--accent-dark),
+        0 0 120px 30px rgba(87, 104, 61, 0.7);
+}
+
+.cardShape h2 {
+    margin: 16px 0 4px;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+.cardShape p  { margin: 0 0 16px; color: rgba(255, 255, 255, 0.65); }
+
+.profile {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Redes sociais */
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.social {
+    width: 24px;
+    display: block;
+    transition: transform 0.15s ease;
+}
+
+.socials a:hover .social { transform: scale(1.15); }
+
+/* Botões de navegação */
+.links {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    display: block;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.25);
+    color: white;
+    text-decoration: none;
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--accent);
+    color: black;
+    outline: none;
+}
