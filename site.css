@@ -285,3 +285,9 @@ body.site .project .stack {
 .v-tagline { margin: 0 0 16px; color: rgba(255, 255, 255, 0.85); }
 .viewer-body ul { margin: 0 0 18px; padding-left: 18px; color: rgba(255, 255, 255, 0.75); font-size: 14px; line-height: 1.7; }
 .v-stack { display: block; margin-bottom: 20px; font-size: 12px; color: rgba(255, 255, 255, 0.5); }
+.viewer-panel { width: min(620px, 100%); }
+.viewer-body h4 { margin: 20px 0 6px; font-size: 13px; color: var(--accent); }
+.viewer-body p { margin: 0; color: rgba(255, 255, 255, 0.75); font-size: 14px; line-height: 1.7; }
+.viewer-body p.v-tagline { margin-bottom: 4px; color: rgba(255, 255, 255, 0.9); font-size: 16px; }
+.viewer-body ul { margin-bottom: 0; }
+.v-stack { margin-top: 20px; }

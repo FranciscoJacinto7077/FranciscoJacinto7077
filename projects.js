@@ -4,27 +4,41 @@ const PROJECTS = [
   {
     name: "StudyMatch",
     tagline: "Balanced student work groups from grades and skills.",
+    problem: "Group work usually forms by friendship or at random, so some groups get all the strong students and others have nobody who knows the hard parts.",
     points: [
-      "Turns each student's grades into a skills profile (1 to 5)",
+      "Turns each student's courses and grades into a skills profile (1 to 5)",
       "Starter quiz so new students get a profile from day one",
-      "Builds groups with near-equal averages; teachers can adjust them",
+      "Sorts students and deals them out in a snake order, so groups end up with near-equal averages",
+      "Teachers import students from CSV and can adjust groups by hand",
       "Anonymous peer reviews update the teamwork skill"
     ],
+    tech: [
+      "REST API in Spring Boot with Spring Security and per-role access (admin, teacher, student)",
+      "Tested with JUnit, Vitest and React Testing Library",
+      "Run like a real team: GitHub Issues, Projects, pull requests and architecture decision records"
+    ],
     context: "Software Quality group project · UPT",
-    stack: "React · Java · Spring Boot · PostgreSQL · JUnit",
+    stack: "React · Vite · Java 21 · Spring Boot · PostgreSQL · JUnit",
     link: "https://github.com/ELZY01/Grupo2_QS_Project"
   },
   {
     name: "Foundline",
     tagline: "Connects people with an idea to people who can build it.",
+    problem: "People with ideas struggle to find someone who can actually build them, and builders struggle to find projects worth their time.",
     points: [
-      "Profiles show real proof of work: GitHub, LinkedIn, portfolio",
+      "Sign in with GitHub, Google, LinkedIn or X",
+      "Profiles show real proof of work: repos, LinkedIn, portfolio or something shipped",
       "Say if you're ready to build, looking for builders, or both",
-      "Swipe through people and projects, match and chat 1:1",
-      "Built for iOS, Android and web"
+      "Swipe through people and projects; a mutual interest opens a 1:1 chat",
+      "Success is measured by projects that actually start"
+    ],
+    tech: [
+      "One Expo app for iOS, Android and web",
+      "Supabase backend: Postgres with row-level security, realtime chat, storage and edge functions",
+      "Landing page with waitlist in Next.js on Vercel"
     ],
     context: "Own project · in progress",
-    stack: "Expo · React Native · Next.js · Supabase",
+    stack: "Expo · React Native · TypeScript · Next.js · Supabase",
     link: ""
   }
 ];
@@ -54,7 +68,12 @@ const PROJECTS = [
       <span class="v-context">${esc(p.context)}</span>
       <h2>${esc(p.name)}</h2>
       <p class="v-tagline">${esc(p.tagline)}</p>
+      <h4>The problem</h4>
+      <p>${esc(p.problem)}</p>
+      <h4>What it does</h4>
       <ul>${p.points.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+      <h4>Under the hood</h4>
+      <ul>${p.tech.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
       <span class="v-stack">${esc(p.stack)}</span>
       ${p.link ? `<a class="pill primary" href="${esc(p.link)}" target="_blank" rel="noopener">View code →</a>` : ''}`;
     setTimeout(() => { viewer.hidden = false; viewer.querySelector('.close').focus(); }, 220);
