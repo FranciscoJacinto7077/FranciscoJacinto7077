@@ -5,7 +5,6 @@
 Computer Engineering student at **Universidade Portucalense** (Porto, Portugal).
 I like taking ideas from zero to deployed — full-stack web, mobile apps and the occasional compiler.
 
-- Building **Foundline**, a platform that connects founders with builders
 - Heading into AI next — aiming for a master's in Artificial Intelligence
 - Open to internships and part-time developer roles
 - [LinkedIn](https://www.linkedin.com/in/francisco-mf-jacinto/)
