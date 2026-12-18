@@ -11,7 +11,7 @@ $ ./francisco_jacinto --greet
 
 <h1 align="center">Francisco Jacinto</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7D9458&center=true&vCenter=true&width=520&lines=Computer+Engineering+Student+%40+UPT;Building+products+people+actually+use;Probably+shipping+a+side+project+right+now" alt="Typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7D9458&center=true&vCenter=true&width=520&lines=Computer+Engineering+Student+%40+UPT;From+idea+to+commit%21;Building+products+people+actually+use;Probably+shipping+a+side+project+right+now" alt="Typing intro">
 </p>
 <p align="center">Porto, Portugal</p>
 
