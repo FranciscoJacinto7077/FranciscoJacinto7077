@@ -1,5 +1,5 @@
 <h1 align="center">Francisco Jacinto</h1>
-<p align="center">Computer Engineering Student · Full-stack Developer · Porto, Portugal</p>
+<p align="center">Computer Engineering Student · Porto, Portugal</p>
 
 ### About me
 Computer Engineering student at **Universidade Portucalense** (Porto, Portugal).
