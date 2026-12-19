@@ -1,4 +1,3 @@
-// Fundo ASCII reativo: ondas animadas + o rato "acende" e empurra os caracteres
 (() => {
   const canvas = document.getElementById('ascii');
   const ctx = canvas.getContext('2d');
@@ -40,19 +39,16 @@
       for (let x = 0; x < cols; x++) {
         const px = x * CELL_W, py = y * CELL_H;
 
-        // campo base: ondas lentas
         let v = Math.sin(x * 0.08 + t * 0.7) + Math.cos(y * 0.12 - t * 0.5)
               + Math.sin((x + y) * 0.05 + t * 0.3);
-        v = (v + 3) / 6; // 0..1
+        v = (v + 3) / 6;
         v *= 0.7;
 
-        // rato: brilho perto do cursor
         const dx = px - mouse.x, dy = py - mouse.y;
         const d = Math.sqrt(dx * dx + dy * dy);
         const glow = Math.max(0, 1 - d / 180);
         v += glow * glow * 0.9;
 
-        // cliques: anéis a expandir
         for (const rp of ripples) {
           const rd = Math.hypot(px - rp.x, py - rp.y);
           const ring = Math.abs(rd - rp.age * 400);
@@ -63,7 +59,6 @@
         const ch = CHARS[Math.floor(v * (CHARS.length - 1))];
         if (ch === ' ') continue;
 
-        // empurra ligeiramente os caracteres para longe do rato
         const push = glow * 10;
         const ox = d ? (dx / d) * push : 0, oy = d ? (dy / d) * push : 0;
 

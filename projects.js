@@ -1,5 +1,3 @@
-// Para adicionar um projeto: acrescenta um objeto à lista.
-// link vazio "" = repo privado (não mostra botão).
 const PROJECTS = [
   {
     name: "StudyMatch",
